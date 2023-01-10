@@ -5,3 +5,5 @@ Tijdens analysefase heb ik gezoecht wat zijn de voordelen om react te gebruiken 
 > * preformance
 > * Usability
 > * Reusable Components
+
+***
