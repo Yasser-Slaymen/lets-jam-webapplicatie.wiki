@@ -7,9 +7,8 @@ Ik heb het Headless CMS hygraph gebruikt. Hierbij worden de tabellen met behulp 
 ## Code 
 Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit project.
 
- * ` 
- // hygraph
-  const [fourthsections, setProducts] = useState(null);
+```react
+ const [fourthsections, setProducts] = useState(null);
   useEffect(() => {
     const fetchProducts = async () => {
       const { fourthsections } = await request(
@@ -32,5 +31,6 @@ Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit proje
     };
 
     fetchProducts();
-  }, []);
-`
+  }, []); 
+
+```
