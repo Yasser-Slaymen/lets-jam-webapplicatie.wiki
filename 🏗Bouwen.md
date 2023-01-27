@@ -7,7 +7,7 @@ Ik heb het Headless CMS hygraph gebruikt. Hierbij worden de tabellen met behulp 
 ## Code 
 Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit project.
 
-```react
+```javascript
  const [fourthsections, setProducts] = useState(null);
   useEffect(() => {
     const fetchProducts = async () => {
