@@ -1,4 +1,4 @@
-Tijdens ontwerpfase heb ik
+Na de analysefase, ben ik verder gegaan naar de ontwerpfase. Tijdens de ontwerpfase, ik heb paar sites op internet gekeken om inspiratie te hebben, Rekening houden met de fdnd huis style. verder begin ik met schetsen op papieren en ook gebruik figma. ieder desing heb ik aandacht besteden  aan de kleuren en layout.
 
 
 ![WhatsApp I](https://user-images.githubusercontent.com/90189815/215081842-ee1d92da-9c47-45da-b3a3-6bd1b069ca8e.jpg)
