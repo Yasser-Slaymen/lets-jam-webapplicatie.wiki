@@ -4,9 +4,6 @@ Na de ontwerpfase,b en ik verdergegaan naar de bouwfase. Tijdens dit project ben
 "React is a framework for building web applications of all sizes, with a beautiful development experience and flexible filesystem-based routing."
 ## Hygraph
 Ik heb het Headless CMS hygraph gebruikt. Hierbij worden de tabellen met behulp van hygraph gefetched. daarna de data renderen in mijn project.
-## Code 
-Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit project.
-
 ```javascript
  const [fourthsections, setProducts] = useState(null);
   useEffect(() => {
@@ -34,3 +31,6 @@ Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit proje
   }, []); 
 
 ```
+## Code 
+Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit project.
+
