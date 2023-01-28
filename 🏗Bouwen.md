@@ -1,4 +1,4 @@
-Na de ontwerpfase,b en ik verdergegaan naar de bouwfase. Tijdens dit project ben ik bezig geweest met Sveltekit en Prismic.
+Na de ontwerpfase,b en ik verdergegaan naar de bouwfase. Tijdens dit project ben ik bezig geweest met React ,Typescript, hygraph en gsap.
 
 ## React.js
 "React is a framework for building web applications of all sizes, with a beautiful development experience and flexible filesystem-based routing."
