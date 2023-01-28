@@ -8,7 +8,7 @@ Tijdens analysefase heb ik gezoecht wat zijn de voordelen om react te gebruiken 
 ***
 
 ## Digital Agency Website:
-ik heb dit project te doen want Een digitaal web agency kan een bedrijf helpen bij het efficiënt gebruiken van hun tijd en middelen door het aanbieden van een one-stop-shop voor al hun digitale behoeften. Vervolgens kan  ze de bedrijven helpen bij het creëren van een unieke en meerwaardige online aanwezigheid die hen onderscheidt van hun concurrenten. Daarom vind ik deze project erg interessant om te doen
+ik heb dit project te willen doen want Een digitaal web agency kan een bedrijf helpen bij het efficiënt gebruiken van hun tijd en middelen door het aanbieden van een one-stop-shop voor al hun digitale behoeften. Vervolgens kan  ze de bedrijven helpen bij het creëren van een unieke en meerwaardige online aanwezigheid die hen onderscheidt van hun concurrenten. Daarom vind ik deze project erg interessant om te doen
 ## Bepaal de stappen die ik ga volgen om geschikte website voor agyncy te bouwen:
 1. Bepaal de doelgroep:
 De doelgroep voor een web agency die websites bouwt voor klanten zijn vaak zakelijke klanten. Dit kunnen bedrijven of organisaties zijn die op zoek zijn naar professionele ontwerp- en ontwikkeldiensten voor hun website of webapplicatie. Deze klanten kunnen variëren van kleine start-ups tot grote multinationals, en kunnen uit verschillende sectoren komen, zoals retail, financiële dienstverlening, technologie, non-profit, enz.
