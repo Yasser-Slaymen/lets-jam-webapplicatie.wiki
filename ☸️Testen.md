@@ -3,7 +3,5 @@ Na de bouwfase, ben ik verder gegaan naar de testfase. Tijdens de testfase heb i
 ### Lighthouse
 * Performance
 * tabe checken
-* Hierdoor was mijn score 100 .
 
 Accissbility
-Hierdoor was mijn score 100 . 
