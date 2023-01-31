@@ -5,6 +5,13 @@ Tijdens analysefase heb ik gezoecht wat zijn de voordelen om react te gebruiken 
 > * preformance
 > * Usability
 > * Reusable Components
+## De voordelen van het gebruik van TypeScript in React zijn:
+
+1. Strikte type-checking en vermindering van fouten
+2. Verbeterde leesbaarheid en onderhoudbaarheid
+3. Uitgebreide IDE-ondersteuning
+4. Toekomstbestendigheid door het ondersteunen van nieuwe ECMAScript-functionaliteiten
+5. Gemakkelijker samenwerken in teams door duidelijke definities van componenten en API's.
 ***
 
 ## Digital Agency Website:
