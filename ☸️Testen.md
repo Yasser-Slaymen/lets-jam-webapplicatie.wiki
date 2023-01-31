@@ -4,5 +4,9 @@ Na de bouwfase, ben ik verder gegaan naar de testfase. Tijdens de testfase heb i
 
 * Focus indicators(Tab)
 toetsenbordgebruiker gebruikt doorgaans de Tab-toets om door interactieve elementen op een webpagina te navigeren: koppelingen,Shift + Tab - navigate backward
+
+***
+
 * Performance
 * Accissbility
+![Screenshot 2023-01-31 210054](https://user-images.githubusercontent.com/90189815/215873615-11c82dc6-31fa-4f1d-a562-db5eabc93292.png)
