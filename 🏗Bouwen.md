@@ -3,7 +3,7 @@ Na de ontwerpfase,b en ik verdergegaan naar de bouwfase. Tijdens dit project ben
 ## React.js
 "React is a framework for building web applications of all sizes, with a beautiful development experience and flexible filesystem-based routing."
 ## Hygraph
-Ik heb het Headless CMS hygraph gebruikt. Hierbij worden de tabellen met behulp van hygraph gefetched. daarna de data renderen in mijn project.
+Ik heb het Headless CMS hygraph gebruikt. Hierbij worden de tabellen met behulp van hygraph gefetched. daarna de data renderen in mijn project. Hier heb ik text, images en title in CMS hygraph geschreven. daarna dit informatie in mijn code ophaalt door de code hierhonder.
 ```javascript
  const [fourthsections, setProducts] = useState(null);
   useEffect(() => {
@@ -33,7 +33,7 @@ Ik heb het Headless CMS hygraph gebruikt. Hierbij worden de tabellen met behulp 
 ```
 
 ## GSAP
-GSAP (GreenSock Animation Platform) is een krachtige JavaScript library voor het creëren van soepele en performante animaties op webpagina's.
+GSAP (GreenSock Animation Platform) is een krachtige JavaScript library voor het creëren van soepele en performante animaties op webpagina's. Hier heb ik scroll animatie doen en gebruik door gsap from to, waarop tijdens de scrolling de elimanten start schijnt en ook heb ik duration gemaakt om de elementen achter elkar schijnt
 ```javascript
 const ap = useRef();
   const details_1 = useRef();
@@ -76,7 +76,7 @@ const ap = useRef();
 
 ```
 ## Code 
-Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit project.
+Hieronder zie je een voorbeeld van wat code die ik heb geschreven voor dit project. Heb ik de informatie die ik uit hygraph heb opgehaald in react code toevoegen.
 ```javascript 
    <>
               {fourthsections.map((fourth: any) => (
